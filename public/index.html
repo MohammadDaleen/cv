@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>CV</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+        <script src="https://kit.fontawesome.com/4f85788e6f.js" crossorigin="anonymous"></script>
+        <link href="./styles.css" rel="stylesheet">
+        <script src="./main.js"></script>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+    <body class="text-white bg-default">
+    <div class="h-100 d-flex flex-column overflow-y-hidden" id="main">
+
+        <nav class="navbar navbar-dark p-1 border-secondary border-bottom border-opacity-25">
+            <div class="container-fluid d-flex align-items-center">
+                <a class="h5 mb-0 navbar-brand" href="">About Me</a>
+            </div>
+        </nav>
+        
+        <div class="d-flex m-0 p-0 h-100 overflow-x-auto">
+            <div class="m-0 p-0 border-secondary border-end border-bottom border-opacity-25">
+                <button class="btn p-3" type="button" data-bs-toggle="collapse" data-bs-target="#sidebar" aria-expanded="false" aria-controls="collapseWidthExample">
+                    <i class="fa-regular fa-copy fa-2xl" style="color: #d7d7d7;"></i>
+                </button>
+            </div>
+
+            <div class="collapse collapse-horizontal show sidebar m-0 p-0 text-nowrap border-secondary border-end border-bottom border-opacity-25" id="sidebar">
+                <div class='d-flex align-items-center p-2 border-secondary border-bottom border-opacity-25'>
+                    EXPLORER
+                </div>
+                <div class="d-flex align-items-center py-3">
+                    <img id="profile" src="./profile.png" class="rounded-circle mx-3" alt="Profile Picture">
+                    <h3 class="m-0 me-3" style="font-family: Georgia;">
+                        <div>MOHAMMAD</div>
+                        <div>ABDOU</div>
+                        <div>DALEEN</div>
+                    </h3>
+                </div>
+                <div id="selected" class="border border-info">
+                    <p class="m-1">
+                        <i class="fa-solid fa-chevron-down" style="color: #ffffff;"></i>
+                        CONTACT
+                    </p>
+                </div>
+                <div>
+                    <p class="m-1 ms-4">
+                        <i class="fa-regular fa-envelope" style="color: #e94234;"></i>
+                        <a href="mailto:mohammaddalien2003@gmail.com">mohammaddalien2003@gmail.com</a>
+                    </p>
+                </div>
+                <div>
+                    <p class="m-1 ms-4">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                        <a href="tel:+966534785904">
+                            +966534785904
+                        </a>
+                    </p>
+                </div>
+                <div>
+                    <p class="m-1 ms-4">
+                        <i class="fa-solid fa-location-dot" style="color: #ff0000;"></i>
+                        Riyadh, Saudi Arabia
+                    </p>
+                </div>
+                <div>
+                    <p class="m-1 ms-4">
+                        <i class="fa-brands fa-linkedin-in" style="color: #519aba;"></i>
+                        <a href="https://linkedin.com/in/mohammad-daleen-b43799285" target="_blank" rel="noopener noreferrer">My linkedin</a>
+                    </p>
+                </div>    
+            </div>
+            
+            <div id="code" class="p-0 m-0 d-flex flex-column container-fluid">
+
+                <div id="navbar" class='d-flex align-items-center overflow-y-scroll'>
+                    
+                    <div id="html" class="d-flex align-items-center justify-content-center p-2">
+                        <div class="d-flex justify-content-start align-items-center">                        
+                            <i class="fa-solid fa-angle-left" style="color: #e37932;"></i>
+                            <i class="fa-solid fa-angle-right" style="color: #e37932;"></i>
+                        </div>
+                        <div class="mx-2">
+                            professional_profile.html
+                        </div>
+                        <i class="fa-solid fa-xmark" style="color: #ffffff;"></i>
+                    </div>
+    
+                    <div id="css" class="d-flex align-items-center justify-content-center p-2">
+                        <i class="fa-solid fa-hashtag" style="color: #519aba;"></i>
+                        <div class="mx-2">
+                            education_and_certificates.css
+                        </div>
+                        <i class="fa-solid fa-xmark" style="color: #ffffff;"></i>
+                    </div>
+    
+                    <div id="py" class="d-flex align-items-center justify-content-center p-2">
+                        <i class="fa-brands fa-python" style="color: #519aba;"></i>
+                        <div class="mx-2">
+                            projects.py
+                        </div>
+                        <i class="fa-solid fa-xmark" style="color: #ffffff;"></i>
+                    </div>
+    
+                    <div id="js" class="d-flex align-items-center justify-content-center p-2">
+                        <i class="fa-brands fa-square-js" style="color: #cbcb41;"></i>
+                        <div class="mx-2">
+                            linguistic_skills_and_hobbies.js
+                        </div>
+                        <i class="fa-solid fa-xmark" style="color: #ffffff;"></i>
+                    </div>
+    
+                </div>
+                
+                <ol id="html-code" class="m-0 border-secondary border-bottom border-opacity-25 h-50 overflow-y-scroll text-nowrap" style="display: none;">
+                    <li><span class="ms-4 sub-sign">&lt;</span><span class="tag">ul</span>&nbsp;<span class="attr">id</span><span class="sign">=</span><span class="string">"professional_profile"</span><span class="sub-sign">&gt;</span></li>
+    
+                    <li><span class="sub-sign ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&lt;</span><span class="tag">li</span><span class="sub-sign">&gt;</span></li>
+                    <li><span class="innerHTML ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Full stack developer working with a lot of languages, frameworks, and technologies</span></li>
+                    <li><span class="innerHTML ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;such as: Python, HTML, CSS, JavaScript, SQL, C, Django, React.JS, Git, Flask, Jinja, Bootstrap, Sass, Docker</span></li>
+                    <li><span class="sub-sign ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&lt;/</span><span class="tag">li</span><span class="sub-sign">&gt;</span></li>
+    
+                    <li><span class="sub-sign ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&lt;</span><span class="tag">li</span><span class="sub-sign">&gt;</span></li>
+                    <li><span class="innerHTML ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1 year of Python and JavaScript experience (9 months of Flask/Jinja +3 months of Django/React.JS)</span></li>
+                    <li><span class="sub-sign ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&lt;/</span><span class="tag">li</span><span class="sub-sign">&gt;</span></li>
+                    
+                    <li><span class="sub-sign ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&lt;</span><span class="tag">li</span><span class="sub-sign">&gt;</span></li>
+                    <li class="d-flex"><span class="innerHTML ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="sub-sign">&lt;</span><span class="tag">a</span><span class="attr">&nbsp;href</span><span class="sign">=</span><span class="string">"</span><a href="https://certificates.cs50.io/2b7e2e2f-398a-4945-9944-f7ee59d0bc77.pdf" target="_blank" rel="noopener noreferrer">Link of Certificate</a><span class="string">"</span><span class="sub-sign">&gt;</span>Harvard Certified Professional in CS50x<span class="sub-sign">&lt;/</span><span class="tag">a</span><span class="sub-sign">&gt;</span></span></li>
+                    <li class="d-flex"><span class="sub-sign ms-4">&nbsp;&nbsp;&nbsp;&nbsp;&lt;/</span><span class="tag">li</span><span class="sub-sign">&gt;</span></li>
+                    
+                    <li class="d-flex"><span class="ms-4 sub-sign">&lt;/</span><span class="tag">ul</span><span class="sub-sign">&gt;</span></li>
+                </ol>
+    
+                <ol id="css-code" class="m-0 border-secondary border-bottom border-opacity-25 h-50 overflow-y-scroll text-nowrap" style="display: none;">
+                    <li><span class="ms-4 selector">#education&nbsp;&lcub;</span>
+    
+                    <li><span class="ms-4 attr">&nbsp;&nbsp;&nbsp;&nbsp;high-school</span>:<span class="string">&nbsp;Passed General Secondary Exams Scientific with 99.78%</span>;
+                    <li><span class="ms-4 attr">&nbsp;&nbsp;&nbsp;&nbsp;university</span>:<span class="string">&nbsp;Bachelor's degree in <b><i>Computer Science</i></b> with 3.93 of 4.00 GPA from Faculy of </span>
+                    <li><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;Computer Studies FCS(Arab Open University(AOU)) [will finish in 2025] in Saudi Arabia</span>;
+                    
+                    <li><span class="ms-4 selector">&lcub;</span>
+    
+                    <li></li>
+
+                    <li><span class="ms-4 selector">#certificates&nbsp;&lcub;</span>
+    
+                    <li><span class="ms-4 attr">&nbsp;&nbsp;&nbsp;&nbsp;cs50x</span>:<span class="string">&nbsp;Harvard Certified Professional in CS50x (Computer Science)</span>;
+                    <li><span class="ms-4 attr">&nbsp;&nbsp;&nbsp;&nbsp;hour-of-code-2020</span>:<span class="string">&nbsp;Microsoft Certificate of Completion of the Hour of Code 2020</span>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;and for demonstrating creativity and problem solving skills</span>;
+                    <li class="d-flex"><span class="ms-4 attr">&nbsp;&nbsp;&nbsp;&nbsp;cs50w</span>:<span class="string">&nbsp;Currently taking CS50w (Harvard's Course for Web Development)</span>;
+
+                    <li class="d-flex"><span class="ms-4 selector">&lcub;</span>
+                </ol>
+                
+                <ol id="py-code" class="m-0 border-secondary border-bottom border-opacity-25 h-50 overflow-y-scroll text-nowrap" style="display: none;">
+                    <li><span class="ms-4 reserve">import</span><span class="lib">&nbsp;urllib.request</span></li>
+                    <li></li>
+                    <li><span class="ms-4 tag">class</span><span class="lib">&nbsp;Project</span><span class="sign">:</span></li>
+                    <li><span class="ms-4 tag">&nbsp;&nbsp;&nbsp;&nbsp;def</span><span class="func">&nbsp;__init__</span><span class="bracket">&lpar;<span class="variable">self<span class="sign">,&nbsp;</span>description<span class="sign">,&nbsp;</span>url</span>&rpar;</span><span class="sign">:</span></li>
+                    <li><span class="ms-4 variable">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self<span class="sign">.</span>description<span class="sign">&nbsp;=&nbsp;</span>description</span></li>
+                    <li><span class="ms-4 variable">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;self<span class="sign">.</span>url<span class="sign">&nbsp;=&nbsp;</span><span class="lib">urllib</span><span class="sign">.</span><span class="lib">request</span><span class="sign">.</span><span class="func">urlopen</span><span class="bracket">&lpar;</span>url<span class="bracket">&rpar;</span></span></li>
+                    <li></li>
+                    <li><span class="ms-4 variable">projectBroom</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"A website that offeres device care services"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://github.com/MohammadDaleen/FP50" target="_blank" rel="noopener noreferrer">https://github.com/MohammadDaleen/FP50</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+                    <li class="d-flex"></li>
+                    <li class="d-flex"><span class="ms-4 variable">projectSearch</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"Google-like user interface connected to google search engine"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://search.moe.is-a.dev" target="_blank" rel="noopener noreferrer">https://search.moe.is-a.dev</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+                    <li class="d-flex"></li>
+                    <li class="d-flex"><span class="ms-4 variable">projectWiki</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"Encyclopedia that functions just like Wikipedia (stores data as MarkDown language)"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://wiki.moe.is-a.dev" target="_blank" rel="noopener noreferrer">https://wiki.moe.is-a.dev</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+                    <li class="d-flex"></li>
+                    <li class="d-flex"><span class="ms-4 variable">projectCommerce</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"Ebay-like auctions website that allows users to bid on listed stuff"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://auctions.moe.is-a.dev" target="_blank" rel="noopener noreferrer">https://auctions.moe.is-a.dev</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+                    <li class="d-flex"></li>
+                    <li class="d-flex"><span class="ms-4 variable">projectMail</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"Gmail-like mail webapp that allows users to send and recive emails (sandbox)"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://mail.moe.is-a.dev" target="_blank" rel="noopener noreferrer">https://mail.moe.is-a.dev</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+                    <li class="d-flex"></li>
+                    <li class="d-flex"><span class="ms-4 variable">projectAouConnect</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"Social media webapp for Arab Open University (AOU) students to share posts and connect"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://aou.moe.is-a.dev" target="_blank" rel="noopener noreferrer">https://aou.moe.is-a.dev</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+                    <li class="d-flex"></li>
+                    <li class="d-flex"><span class="ms-4 variable">projectFuseDocs</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"Hierarchical content authoring tool with rich-text, media attachments, and LaTeX math"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://fusedocs.moe.is-a.dev" target="_blank" rel="noopener noreferrer">https://fusedocs.moe.is-a.dev</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+                    <li class="d-flex"></li>
+                    <li class="d-flex"><span class="ms-4 variable">projectCS50AI</span><span class="sign">&nbsp;=&nbsp;</span><span class="lib">Project</span><span class="bracket">&lpar;<span class="string">"Interactive hub showcasing 12 Harvard CS50AI projects (search, logic, ML, NLP, neural nets)"<span class="sign">,&nbsp;</span></span></span></li>
+                    <li class="d-flex"><span class="ms-4 string">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"<a href="https://ai.moe.is-a.dev" target="_blank" rel="noopener noreferrer">https://ai.moe.is-a.dev</a>"</span><span class="bracket">&rpar;&nbsp;</span></li>
+    
+                </ol>
+    
+                <ol id="js-code" class="m-0 border-secondary border-bottom border-opacity-25 h-50 overflow-y-scroll text-nowrap" style="display: none;">
+                    <li><span class="ms-4 sign">function</span><span class="variable">&nbsp;linguistic_skills</span><span class="bracket">&lpar;&rpar; &lbrace;</span></li>
+                    
+                    <li><span class="ms-4 tag">&nbsp;&nbsp;&nbsp;&nbsp;const</span><span class="variable">&nbsp;arabic</span><span class="sign">&nbsp;=&nbsp;</span><span class="string">'Native'</span><span class="sign">;</span></li>
+                    <li><span class="ms-4 tag">&nbsp;&nbsp;&nbsp;&nbsp;let</span><span class="variable">&nbsp;english</span><span class="sign">&nbsp;=&nbsp;</span><span class="string">'Very Good'</span><span class="sign">;</span></li>
+                    <li><span class="ms-4 tag">&nbsp;&nbsp;&nbsp;&nbsp;let</span><span class="variable">&nbsp;turkish</span><span class="sign">&nbsp;=&nbsp;</span><span class="string">'Beginner'</span><span class="sign">;</span></li>
+    
+                    <li><span class="ms-4"><span class="bracket">&rbrace;</span></li>
+    
+                    <li></li>
+    
+                    <li><span class="ms-4 sign">function</span><span class="variable">&nbsp;hobbies</span><span class="bracket">&lpar;&rpar; &lbrace;</span></li>
+                    
+                    <li><span class="ms-4 tag">&nbsp;&nbsp;&nbsp;&nbsp;let</span><span class="variable">&nbsp;hobbies</span><span class="sign">&nbsp;=&nbsp;</span><span class="string"><span class="bracket">&lbrack;</span>'Making new stuff (Coding)'<span class="sign">,&nbsp;</span>'Volleyball'<span class="bracket">&rbrack;</span></span><span class="sign">;</span></li>
+    
+                    <li><span class="ms-4"><span class="bracket">&rbrace;</span></li>
+                </ol>
+    
+                
+                <footer>
+                    © 2023. All rights reserved.
+                </footer>
+                
+    
+            </div>
+        </div>
+        
+    </div>
+    </body>
+</html>
