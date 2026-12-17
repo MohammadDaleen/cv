@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mohammad Daleen — Portfolio | Visual Studio Code</title>
-  <meta name="description" content="Mohammad Abdou Daleen — Computer Science Graduate, Full-Stack Developer & AI Enthusiast. Interactive VS Code Dark Modern portfolio with simulated bash terminal.">
-  <meta name="theme-color" content="#181818">
+  <meta name="description" content="Mohammad Abdou Daleen — Computer Science Graduate, Full-Stack Developer & AI Enthusiast. Interactive VS Code portfolio with Reader View and simulated bash terminal.">
+  <meta name="theme-color" content="#0d0d0d">
   <link rel="icon" type="image/png" href="./profile.png">
   <link rel="stylesheet" href="./styles.css">
   <script src="./vfs.js" defer></script>
@@ -14,7 +14,7 @@
 <body>
   <div class="workbench" id="workbench">
 
-    <!-- Top Title Bar -->
+    <!-- Top Title Bar (Windows / VS Code Floating Islands Style) -->
     <header class="title-bar" role="banner">
       <div class="title-left">
         <button type="button" class="icon-btn mobile-menu-btn" id="mobile-sidebar-btn" aria-label="Toggle Explorer Sidebar" title="Toggle Explorer (Ctrl+B)">
@@ -22,23 +22,25 @@
             <path d="M14 2H2a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V3a1 1 0 0 0-1-1zm-9 11H2V3h3v10zm9 0H6V3h8v10z"/>
           </svg>
         </button>
-        <div class="window-dots" aria-hidden="true">
-          <span class="dot dot-close"></span>
-          <span class="dot dot-min"></span>
-          <span class="dot dot-max"></span>
-        </div>
         <span class="vscode-badge" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="15" height="15" fill="none">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
             <path d="M17.5 2.5L21 4.2v15.6l-3.5 1.7-8.5-7.8-4.2 3.2-1.8-.9V8l1.8-.9 4.2 3.2L17.5 2.5zm0 4.3L11.6 12l5.9 5.2V6.8zM5 9.8v4.4L7.7 12 5 9.8z" fill="#0078d4"/>
           </svg>
         </span>
+        <nav class="window-menus" aria-label="Workbench Menu">
+          <button type="button" class="window-menu-btn" id="menu-file-btn" title="Reopen all workspace tabs">File</button>
+          <button type="button" class="window-menu-btn" id="menu-edit-btn" title="Toggle Word Wrap (Alt+Z)">Edit</button>
+          <button type="button" class="window-menu-btn" id="menu-view-btn" title="Toggle Explorer Sidebar (Ctrl+B)">View</button>
+          <button type="button" class="window-menu-btn" id="menu-terminal-btn" title="Toggle Terminal Panel (Ctrl+`)">Terminal</button>
+          <button type="button" class="window-menu-btn" id="menu-help-btn" title="Show Terminal Help">Help</button>
+        </nav>
       </div>
 
       <button type="button" class="title-command-pill" id="command-search-btn" title="Search workspace files with grep in terminal">
         <svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true">
           <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zm-5.242.656a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/>
         </svg>
-        <span class="title-text">mohammad-daleen — Portfolio</span>
+        <span class="title-text">mohammad-daleen — Visual Studio Code</span>
       </button>
 
       <div class="title-actions">
@@ -55,35 +57,37 @@
       </div>
     </header>
 
-    <!-- Main Workbench Body -->
+    <!-- Main Workbench Body (Floating Islands Row) -->
     <div class="workbench-body">
 
-      <!-- Activity Bar -->
+      <!-- Activity Bar Island -->
       <nav class="activity-bar" aria-label="Activity Bar">
         <div class="activity-top">
           <button type="button" class="activity-btn is-active" id="activity-explorer" aria-label="Explorer" title="Explorer (Ctrl+B)">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
+            <!-- Authentic VS Code overlapping double-sheet Explorer SVG -->
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17.5 19H8a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 8 2.5h6.5L19 7v10.5A1.5 1.5 0 0 1 17.5 19z"/>
+              <path d="M14.5 2.5V7H19"/>
+              <path d="M6.5 6.5H5A1.5 1.5 0 0 0 3.5 8v12A1.5 1.5 0 0 0 5 21.5h9.5A1.5 1.5 0 0 0 16 20v-1"/>
             </svg>
           </button>
           <button type="button" class="activity-btn" id="activity-search" aria-label="Search in Files (Terminal grep)" title="Search in Files (opens terminal grep)">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-              <circle cx="11" cy="11" r="7"/>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10.5" cy="10.5" r="6.5"/>
+              <line x1="20" y1="20" x2="15.2" y2="15.2"/>
             </svg>
           </button>
           <button type="button" class="activity-btn" id="activity-git" aria-label="Source Control (git status)" title="Source Control (runs git status)">
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-              <circle cx="6" cy="6" r="2.5"/>
-              <circle cx="18" cy="8" r="2.5"/>
-              <circle cx="6" cy="18" r="2.5"/>
-              <path d="M6 8.5v7M8.5 6.5c4.5 0 9.5 1 9.5 4.5"/>
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="6.5" cy="6" r="2.25"/>
+              <circle cx="17.5" cy="8.5" r="2.25"/>
+              <circle cx="6.5" cy="18" r="2.25"/>
+              <path d="M6.5 8.25v7.5"/>
+              <path d="M6.5 15.75c0-3.5 11-2 11-5"/>
             </svg>
-            <span class="activity-badge">6</span>
           </button>
           <a class="activity-btn" href="https://github.com/MohammadDaleen" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" title="GitHub — MohammadDaleen">
-            <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
               <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
             </svg>
           </a>
@@ -95,9 +99,11 @@
         </div>
         <div class="activity-bottom">
           <button type="button" class="activity-btn" id="activity-terminal" aria-label="Toggle Simulated Terminal" title="Toggle Terminal (Ctrl+`)">
-            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-              <polyline points="4 17 10 11 4 5"/>
-              <line x1="12" y1="19" x2="20" y2="19"/>
+            <!-- Crisp >_ Terminal box SVG -->
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.75" y="4" width="18.5" height="16" rx="2.5"/>
+              <polyline points="7 9.5 10.25 12.25 7 15"/>
+              <line x1="12.5" y1="15.25" x2="17" y2="15.25"/>
             </svg>
           </button>
         </div>
@@ -106,7 +112,7 @@
       <!-- Mobile Drawer Backdrop -->
       <div class="sidebar-backdrop" id="sidebar-backdrop" aria-hidden="true"></div>
 
-      <!-- Left Explorer Sidebar -->
+      <!-- Left Explorer Sidebar Island -->
       <aside class="sidebar" id="sidebar" aria-label="Explorer Sidebar">
         <div class="sidebar-header">
           <span>EXPLORER</span>
@@ -126,7 +132,7 @@
 
         <div class="sidebar-scroll">
           <!-- Workspace Files Section -->
-          <div class="sidebar-section">
+          <div class="sidebar-section" id="files-section">
             <button type="button" class="section-toggle" id="files-section-toggle" aria-expanded="true">
               <svg class="chevron" viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
                 <path d="M5.7 13.7L5 13l4.6-4.6L5 3.7l.7-.7 5.3 5.3-5.3 5.4z"/>
@@ -137,7 +143,7 @@
           </div>
 
           <!-- Contact & Links Section -->
-          <div class="sidebar-section">
+          <div class="sidebar-section" id="contact-section">
             <button type="button" class="section-toggle" id="contact-section-toggle" aria-expanded="true">
               <svg class="chevron" viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true">
                 <path d="M5.7 13.7L5 13l4.6-4.6L5 3.7l.7-.7 5.3 5.3-5.3 5.4z"/>
@@ -193,74 +199,98 @@
         </div>
       </aside>
 
-      <!-- Main Editor + Terminal Column -->
-      <main class="editor-area" id="editor-area">
+      <!-- Floating-Gap Resize Sash (Desktop) -->
+      <div class="sidebar-resizer" id="sidebar-resizer" role="separator" aria-orientation="vertical" aria-label="Resize Explorer Sidebar"></div>
 
-        <!-- Closable Tab Bar -->
-        <div class="tab-bar-wrapper">
-          <div class="tab-bar" id="tab-bar" role="tablist" aria-label="Open Files"></div>
-        </div>
+      <!-- Main Right Column (Editor Island + Terminal Island) -->
+      <main class="editor-column" id="editor-column">
 
-        <!-- Breadcrumbs & Editor Actions -->
-        <div class="breadcrumbs-bar" id="breadcrumbs-bar">
-          <div class="breadcrumbs" id="breadcrumbs" aria-label="File Breadcrumb">
-            <span class="crumb-root">mohammad-daleen</span>
-            <span class="crumb-sep" aria-hidden="true">›</span>
-            <span class="crumb-file" id="crumb-file">README.md</span>
+        <!-- Editor Island -->
+        <section class="editor-area" id="editor-area" aria-label="Code Editor">
+
+          <!-- Pill Tab Bar -->
+          <div class="tab-bar-wrapper">
+            <div class="tab-bar" id="tab-bar" role="tablist" aria-label="Open Files"></div>
           </div>
-          <div class="editor-controls">
-            <button type="button" class="toolbar-chip" id="wrap-toggle-btn" title="Toggle Word Wrap (Alt+Z)" aria-pressed="false">
-              Wrap: Off
-            </button>
+
+          <!-- Breadcrumbs & View Mode / Wrap Controls -->
+          <div class="breadcrumbs-bar" id="breadcrumbs-bar">
+            <div class="breadcrumbs" id="breadcrumbs" aria-label="File Breadcrumb">
+              <span class="crumb-root">mohammad-daleen</span>
+              <span class="crumb-sep" aria-hidden="true">›</span>
+              <span class="crumb-file" id="crumb-file">README.md</span>
+            </div>
+            <div class="editor-controls">
+              <div class="view-mode-toggle" id="view-mode-toggle" role="group" aria-label="Editor View Mode">
+                <button type="button" class="view-mode-btn is-active" id="mode-code-btn" aria-pressed="true" title="View syntax-highlighted source">Code View</button>
+                <button type="button" class="view-mode-btn" id="mode-reader-btn" aria-pressed="false" title="View clean formatted reader layout">Reader View</button>
+              </div>
+              <button type="button" class="toolbar-chip is-active" id="wrap-toggle-btn" title="Toggle Word Wrap (Alt+Z)" aria-pressed="true">
+                Wrap: On
+              </button>
+            </div>
           </div>
-        </div>
 
-        <!-- Editor Viewport -->
-        <div class="editor-viewport" id="editor-viewport">
-          <!-- Syntax-Highlighted Code View -->
-          <div class="code-view" id="code-view" tabindex="0" aria-label="Code Editor Content"></div>
+          <!-- Editor Viewport -->
+          <div class="editor-viewport" id="editor-viewport">
+            <!-- Syntax-Highlighted Code View -->
+            <div class="code-view is-wrapped" id="code-view" tabindex="0" aria-label="Code Editor Content"></div>
 
-          <!-- Image Preview View (for profile.png) -->
-          <div class="image-preview hidden" id="image-preview" aria-label="Image Preview">
-            <div class="image-preview-toolbar">
-              <div class="image-meta" id="image-meta">PNG · Loading dimensions...</div>
-              <div class="image-zoom-controls">
-                <button type="button" class="toolbar-chip" id="zoom-fit-btn" data-zoom="fit">Fit</button>
-                <button type="button" class="toolbar-chip" id="zoom-100-btn" data-zoom="100">100%</button>
-                <button type="button" class="toolbar-chip" id="zoom-150-btn" data-zoom="150">150%</button>
+            <!-- Reader View -->
+            <div class="reader-view hidden" id="reader-view" tabindex="0" aria-label="Reader View Content"></div>
+
+            <!-- Image Preview View (for profile.png — zero caption text) -->
+            <div class="image-preview hidden" id="image-preview" aria-label="Image Preview">
+              <div class="image-preview-toolbar">
+                <div class="image-meta" id="image-meta">PNG · Loading dimensions...</div>
+                <div class="image-zoom-controls">
+                  <button type="button" class="toolbar-chip" id="zoom-fit-btn" data-zoom="fit">Fit</button>
+                  <button type="button" class="toolbar-chip" id="zoom-100-btn" data-zoom="100">100%</button>
+                  <button type="button" class="toolbar-chip" id="zoom-150-btn" data-zoom="150">150%</button>
+                </div>
+              </div>
+              <div class="image-canvas" id="image-canvas">
+                <div class="image-frame">
+                  <img src="./profile.png" alt="Mohammad Abdou Daleen portrait" id="preview-img">
+                </div>
               </div>
             </div>
-            <div class="image-canvas" id="image-canvas">
-              <div class="image-frame">
-                <img src="./profile.png" alt="Mohammad Abdou Daleen portrait" id="preview-img">
-                <div class="image-caption" id="image-caption">Mohammad Abdou Daleen — Riyadh, Saudi Arabia</div>
+
+            <!-- Empty Editor Watermark -->
+            <div class="empty-watermark hidden" id="empty-watermark">
+              <svg class="watermark-logo" viewBox="0 0 24 24" width="96" height="96" fill="none" aria-hidden="true">
+                <path d="M17.5 2.5L21 4.2v15.6l-3.5 1.7-8.5-7.8-4.2 3.2-1.8-.9V8l1.8-.9 4.2 3.2L17.5 2.5zm0 4.3L11.6 12l5.9 5.2V6.8zM5 9.8v4.4L7.7 12 5 9.8z" fill="currentColor" opacity="0.22"/>
+                <path d="M17.5 2.5L21 4.2v15.6l-3.5 1.7-8.5-7.8-4.2 3.2-1.8-.9V8l1.8-.9 4.2 3.2L17.5 2.5zm0 4.3L11.6 12l5.9 5.2V6.8z" stroke="currentColor" stroke-width="0.75" opacity="0.45"/>
+              </svg>
+              <h2>No Open Editors</h2>
+              <p class="watermark-hint">Select a file from the Explorer sidebar or use the bash terminal (<code>open README.md</code> or <code>code .</code>).</p>
+              <div class="watermark-shortcuts">
+                <div><kbd>Ctrl</kbd> + <kbd>B</kbd> Toggle Explorer</div>
+                <div><kbd>Ctrl</kbd> + <kbd>`</kbd> Toggle Terminal</div>
+                <div><kbd>Alt</kbd> + <kbd>Z</kbd> Word Wrap</div>
               </div>
+              <button type="button" class="primary-btn" id="reopen-all-btn">Reopen All Tabs</button>
             </div>
           </div>
 
-          <!-- Empty Editor Watermark -->
-          <div class="empty-watermark hidden" id="empty-watermark">
-            <svg viewBox="0 0 24 24" width="84" height="84" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
-              <path d="M17.5 2.5L21 4.2v15.6l-3.5 1.7-8.5-7.8-4.2 3.2-1.8-.9V8l1.8-.9 4.2 3.2L17.5 2.5zm0 4.3L11.6 12l5.9 5.2V6.8z"/>
-            </svg>
-            <h2>No Open Editors</h2>
-            <p class="watermark-hint">Select a file from the Explorer sidebar or use the bash terminal (`open README.md` or `code .`).</p>
-            <div class="watermark-shortcuts">
-              <div><kbd>Ctrl</kbd> + <kbd>B</kbd> Toggle Explorer</div>
-              <div><kbd>Ctrl</kbd> + <kbd>`</kbd> Toggle Terminal</div>
-            </div>
-            <button type="button" class="primary-btn" id="reopen-all-btn">Reopen All Tabs</button>
-          </div>
-        </div>
+        </section>
 
-        <!-- Simulated Bash Terminal Panel -->
-        <section class="terminal-panel" id="terminal-panel" aria-label="Simulated Bash Terminal">
+        <!-- Terminal Island -->
+        <section class="terminal-panel" id="terminal-panel" aria-label="Bottom Workbench Panel">
           <div class="terminal-resizer" id="terminal-resizer" role="separator" aria-orientation="horizontal" aria-label="Resize Terminal"></div>
           <div class="terminal-header">
             <div class="panel-tabs" role="tablist" aria-label="Panel Views">
-              <button type="button" class="panel-tab" id="problems-tab-btn" data-panel-hint="problems" role="tab" aria-selected="false">PROBLEMS <span class="count-pill">0</span></button>
-              <button type="button" class="panel-tab is-active" id="terminal-tab-btn" data-panel-hint="terminal" role="tab" aria-selected="true">
-                TERMINAL <span class="shell-pill">bash</span>
+              <button type="button" class="panel-tab" id="problems-tab-btn" data-panel-hint="problems" role="tab" aria-selected="false" tabindex="-1">
+                Problems <span class="count-pill">0</span>
+              </button>
+              <button type="button" class="panel-tab" id="output-tab-btn" data-panel-hint="output" role="tab" aria-selected="false" tabindex="-1">
+                Output
+              </button>
+              <button type="button" class="panel-tab" id="debug-tab-btn" data-panel-hint="debug" role="tab" aria-selected="false" tabindex="-1">
+                Debug Console
+              </button>
+              <button type="button" class="panel-tab is-active" id="terminal-tab-btn" data-panel-hint="terminal" role="tab" aria-selected="true" tabindex="0">
+                Terminal <span class="shell-pill">bash</span>
               </button>
             </div>
             <div class="panel-actions">
@@ -282,27 +312,52 @@
             </div>
           </div>
 
-          <div class="problems-view hidden" id="problems-view" role="tabpanel" aria-labelledby="problems-tab-btn">
+          <div class="panel-body-view problems-view hidden" id="problems-view" role="tabpanel" aria-labelledby="problems-tab-btn">
             <div class="problems-empty">No problems have been detected in the workspace.</div>
+          </div>
+
+          <div class="panel-body-view output-view hidden" id="output-view" role="tabpanel" aria-labelledby="output-tab-btn">
+            <div class="output-line"><span class="output-tag is-info">[info]</span> Cloudflare Pages static bundle ready (<code>cv/public</code> · branch <code>deploy/pages</code>).</div>
+            <div class="output-line"><span class="output-tag is-success">[done]</span> Indexed 6 workspace files (<code>README.md</code>, <code>experience.ts</code>, <code>skills.yaml</code>, <code>projects.py</code>, <code>education.sql</code>, <code>profile.png</code>) — 0 errors, 0 warnings.</div>
+            <div class="output-line"><span class="output-tag is-muted">[hint]</span> Switch between Code View and Reader View in the editor toolbar or inspect files via Terminal.</div>
+          </div>
+
+          <div class="panel-body-view debug-view hidden" id="debug-view" role="tabpanel" aria-labelledby="debug-tab-btn">
+            <div class="debug-card">
+              <div class="debug-title">Portfolio Workbench v3 — Read-Only VFS &amp; Sandbox Active</div>
+              <p class="debug-desc">All workspace edits and shell write operations are safely disabled. Use the Terminal tab to explore files, search with <code>grep</code>, or inspect git status.</p>
+              <div class="debug-tips">
+                <span>Try: <code>help</code></span>
+                <span><code>neofetch</code></span>
+                <span><code>grep -i spark</code></span>
+                <span><code>ping broom</code></span>
+              </div>
+            </div>
           </div>
 
           <div class="terminal-body" id="terminal-body" role="tabpanel" aria-labelledby="terminal-tab-btn">
             <div class="terminal-output" id="terminal-output" role="log" aria-live="polite"></div>
             <form class="terminal-prompt-line" id="terminal-form" autocomplete="off">
-              <label for="terminal-input" class="terminal-prompt">
-                <span class="prompt-user">mohammad@moe</span><span class="prompt-sep">:</span><span class="prompt-path">~/portfolio</span><span class="prompt-dollar">$</span>
-              </label>
-              <input
-                type="text"
-                id="terminal-input"
-                class="terminal-input"
-                spellcheck="false"
-                autocapitalize="off"
-                autocomplete="off"
-                autocorrect="off"
-                aria-label="Bash command input"
-                placeholder="Type 'help' or 'ls -la'..."
-              >
+              <div class="prompt-meta" aria-hidden="true">
+                <span class="prompt-user">Mohammad@Moe</span>
+                <span class="prompt-env">MINGW64</span>
+                <span class="prompt-path">~/portfolio</span>
+                <span class="prompt-branch">(deploy/pages)</span>
+              </div>
+              <div class="prompt-input-row">
+                <label for="terminal-input" class="prompt-dollar">$</label>
+                <input
+                  type="text"
+                  id="terminal-input"
+                  class="terminal-input"
+                  spellcheck="false"
+                  autocapitalize="off"
+                  autocomplete="off"
+                  autocorrect="off"
+                  aria-label="Bash command input"
+                  placeholder="Type 'help' or 'ls -la'..."
+                >
+              </div>
             </form>
           </div>
         </section>
@@ -320,14 +375,17 @@
           <span>moe.is-a.dev</span>
         </a>
         <button type="button" class="status-item status-branch" id="status-git-btn" title="Run git log in terminal">
-          <svg viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true">
-            <path d="M11.5 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM4.5 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0 8a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm0-3v2M11.5 7c0 2-7 1-7 3" stroke="currentColor" stroke-width="1.2" fill="none"/>
+          <svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
+            <circle cx="11.5" cy="4" r="1.75"/>
+            <circle cx="4.5" cy="4" r="1.75"/>
+            <circle cx="4.5" cy="12" r="1.75"/>
+            <path d="M4.5 5.75v4.5M11.5 5.75c0 2.5-7 1.25-7 4.5"/>
           </svg>
-          <span>git:(deploy/pages)</span>
+          <span>deploy/pages</span>
         </button>
-        <span class="status-item status-diag" title="No Problems">
-          0 errors, 0 warnings
-        </span>
+        <button type="button" class="status-item status-diag" id="status-diag-btn" title="Open Problems Panel">
+          <span>0 errors 0 warnings</span>
+        </button>
         <button type="button" class="status-item status-terminal-toggle" id="status-terminal-btn" title="Toggle Terminal (Ctrl+`)">
           &gt;_ Terminal
         </button>
